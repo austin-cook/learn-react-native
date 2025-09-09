@@ -1,0 +1,1 @@
+ declare module '*.png'; // allow importing .png files
